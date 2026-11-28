@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retinal-template-screening"
+version = "0.1.0"
+description = "Research code for retinal landmark localization and image-quality screening"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy", "opencv-python", "pandas", "scikit-image"]
+
+[project.optional-dependencies]
+research = ["torch", "torchvision", "Pillow", "tqdm", "matplotlib", "seaborn", "scikit-learn", "imbalanced-learn", "joblib", "lightgbm", "xgboost", "catboost", "jupyterlab"]
+dev = ["pytest", "nbformat", "build"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

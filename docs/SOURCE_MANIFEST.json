@@ -1,0 +1,331 @@
+[
+  {
+    "source": "msri_screening/evaluations.py",
+    "destination": "src/msri_screening/evaluations.py",
+    "source_sha256": "e84ffb971a9220729de8cb1cad069bbad01623ca04571e3209c388b5c4e5ba55"
+  },
+  {
+    "source": "msri_screening/metrics.py",
+    "destination": "src/msri_screening/metrics.py",
+    "source_sha256": "b0ff968537d60b0abe665421dc1470e30d74046c9843d8dbac20561d9d12eca0"
+  },
+  {
+    "source": "msri_screening/utils.py",
+    "destination": "src/msri_screening/utils.py",
+    "source_sha256": "166e0bd434f37b45e47f01600506f4674076f10f214cc61cfdf4489159f9ccdc"
+  },
+  {
+    "source": "msri_screening/visualization.py",
+    "destination": "src/msri_screening/visualization.py",
+    "source_sha256": "bfa381b7488b952b543404c6210141140f6036e953d15c8cea7732e5cc3c9f96"
+  },
+  {
+    "source": "msri_screening/__init__.py",
+    "destination": "src/msri_screening/__init__.py",
+    "source_sha256": "aaa2f19770f69f4ff776eca26c634e217e9912918c26def6c87149462f5aa06b"
+  },
+  {
+    "source": "msri_screening/__main__.py",
+    "destination": "src/msri_screening/__main__.py",
+    "source_sha256": "6a802272d4e75b471abc4b186a28fb79b43bd5137829ea1628f94c61f6a4705b"
+  },
+  {
+    "source": "msri_screening/datasets/Background_dataset.py",
+    "destination": "src/msri_screening/datasets/Background_dataset.py",
+    "source_sha256": "4671fcfa3fbf2c04ef54ea1ca071e90817c898e65b5987545c16f0a5642cf09d"
+  },
+  {
+    "source": "msri_screening/datasets/Custom_dataset.py",
+    "destination": "src/msri_screening/datasets/Custom_dataset.py",
+    "source_sha256": "9af7eb6e2e0bded5230c1c296997e8c9f1709f5b0f0e764d60434bbfdb4534b2"
+  },
+  {
+    "source": "msri_screening/datasets/DRIMD_dataset.py",
+    "destination": "src/msri_screening/datasets/DRIMD_dataset.py",
+    "source_sha256": "7fd90d5fd6571a7470dd4ea3abb94b998ab948075eb0a5958c6aac99318f0cca"
+  },
+  {
+    "source": "msri_screening/datasets/Hospital_dataset.py",
+    "destination": "src/msri_screening/datasets/Hospital_dataset.py",
+    "source_sha256": "8b4a2e22b4c14bd597792bd40745153deb361451067c93b976ceb1a463181603"
+  },
+  {
+    "source": "msri_screening/datasets/IDRiD_dataset.py",
+    "destination": "src/msri_screening/datasets/IDRiD_dataset.py",
+    "source_sha256": "4cdc13b71397decf69d07df49b7fe289c83a6a414b89362bc1e3f5ec8c23a7d3"
+  },
+  {
+    "source": "msri_screening/datasets/MESSIDOR_dataset.py",
+    "destination": "src/msri_screening/datasets/MESSIDOR_dataset.py",
+    "source_sha256": "b3cff96bb422c944c9911f65f69bf2954ec8d4dd275830c7eee1716afab72832"
+  },
+  {
+    "source": "msri_screening/datasets/_utils.py",
+    "destination": "src/msri_screening/datasets/_utils.py",
+    "source_sha256": "439161dc15f37f8f02cd49f35fd661b52ec8b7cb799212c833db3be10b5af18d"
+  },
+  {
+    "source": "msri_screening/datasets/__init__.py",
+    "destination": "src/msri_screening/datasets/__init__.py",
+    "source_sha256": "810ce272691e207d629282a869e434342d2392afce76ddaf7aa5acbf6dd4caab"
+  },
+  {
+    "source": "msri_screening/ML/_feature_extraction.py",
+    "destination": "src/msri_screening/ML/_feature_extraction.py",
+    "source_sha256": "814630b864e49ed84de663e3bab310585f9963894c8352aac95e73fa742949c0"
+  },
+  {
+    "source": "msri_screening/ML/_piplines.py",
+    "destination": "src/msri_screening/ML/_piplines.py",
+    "source_sha256": "2414832c4568a9e0dd6e451b71825fc2f0874d075edcda0f6a1a45cabb67ca69"
+  },
+  {
+    "source": "msri_screening/ML/_utils.py",
+    "destination": "src/msri_screening/ML/_utils.py",
+    "source_sha256": "0aa481ea967536b3166ef2aa2234aac6162b6b710929985a5330ac015093f58f"
+  },
+  {
+    "source": "msri_screening/ML/__init__.py",
+    "destination": "src/msri_screening/ML/__init__.py",
+    "source_sha256": "7b4e10f45f2274b6a77194d9edfce5c722c3f1f28045b4a8499e6efa1b07b736"
+  },
+  {
+    "source": "msri_screening/ML/__main__.py",
+    "destination": "src/msri_screening/ML/__main__.py",
+    "source_sha256": "e1822e930c420dda2853ec38bc48239959925712bdea9a5fee1959f36ca34f58"
+  },
+  {
+    "source": "msri_screening/models/macula_detection.py",
+    "destination": "src/msri_screening/models/macula_detection.py",
+    "source_sha256": "58d4250e9c545c2338874c0dd62b107fc42fbd270d7b8d46136cd7cafa5c8008"
+  },
+  {
+    "source": "msri_screening/models/od_detection.py",
+    "destination": "src/msri_screening/models/od_detection.py",
+    "source_sha256": "3c16924e4db9e9901c637b5bf05b379d83fb37bfb3595f1fc52cdd5713bae7e2"
+  },
+  {
+    "source": "msri_screening/models/_base_model.py",
+    "destination": "src/msri_screening/models/_base_model.py",
+    "source_sha256": "1e205c8cb7804ef124c63655c18bb435b4618b5d146ac777141542d4756de0f7"
+  },
+  {
+    "source": "msri_screening/models/__init__.py",
+    "destination": "src/msri_screening/models/__init__.py",
+    "source_sha256": "a168d6249e8f8728b221fb6948862fe9b5e3e00c336610a7a64a2bb1ae210f61"
+  },
+  {
+    "source": "msri_screening/models/__main__.py",
+    "destination": "src/msri_screening/models/__main__.py",
+    "source_sha256": "6486c0c8072249198ea89394ed8454d2961f2d4935085828243a346a16e2ac8f"
+  },
+  {
+    "source": "msri_screening/template_creation/template_creation.py",
+    "destination": "src/msri_screening/template_creation/template_creation.py",
+    "source_sha256": "b37bbb0be536bbb51e60406e9b0b7d952b6e81f9fdfe1d805fbc3aa8e8c50d2d"
+  },
+  {
+    "source": "msri_screening/template_creation/_evaluations.py",
+    "destination": "src/msri_screening/template_creation/_evaluations.py",
+    "source_sha256": "2e9bca272fc8d2b3bb7def76d8ed51d2056d43bc739d612d17bf741cde1089fd"
+  },
+  {
+    "source": "msri_screening/template_creation/_utils.py",
+    "destination": "src/msri_screening/template_creation/_utils.py",
+    "source_sha256": "e3ad50f40646e99f4f9265bce35fde8ce2cec6f07d4e9a3a18423a835e285dbc"
+  },
+  {
+    "source": "msri_screening/template_creation/__init__.py",
+    "destination": "src/msri_screening/template_creation/__init__.py",
+    "source_sha256": "613bcdfa59b6e0a133b03f09573988724076869947976d43bc474db55cbcebda"
+  },
+  {
+    "source": "Custom_dataset.py",
+    "destination": "archive/legacy/Custom_dataset.py",
+    "source_sha256": "7df8a9d967dbe05655033486bc4f65a6ccc0b5350eb6eb79d53b08414b383492"
+  },
+  {
+    "source": "DRIMD_dataset.py",
+    "destination": "archive/legacy/DRIMD_dataset.py",
+    "source_sha256": "c05c0f9c7e56475db87e52282d1094a88e30a6bc16e90b0e2d3718d1fc342bd1"
+  },
+  {
+    "source": "IDRiD_dataset.py",
+    "destination": "archive/legacy/IDRiD_dataset.py",
+    "source_sha256": "1b08a9eb0e26eddd6eb6fb7049234ee7229f2fc7be31c7c6a7388ce96916f5f3"
+  },
+  {
+    "source": "MESSIDOR_dataset.py",
+    "destination": "archive/legacy/MESSIDOR_dataset.py",
+    "source_sha256": "5788416c19a56a865f2368176ac363b8185561bec6197406bc59484daffbcee4"
+  },
+  {
+    "source": "model.py",
+    "destination": "archive/legacy/model.py",
+    "source_sha256": "902cbeba7ec5b9f00b82eec07f52f277d3effda11f9e67e2e9c4f6eea3c8d08e"
+  },
+  {
+    "source": "model_2.py",
+    "destination": "archive/legacy/model_2.py",
+    "source_sha256": "ab5639bd0ece9b4dcf5d6f499e329cfde8b8b11faa050a3fc008e42d7a75d8b1"
+  },
+  {
+    "source": "optimized_code.py",
+    "destination": "archive/legacy/optimized_code.py",
+    "source_sha256": "1a7ddef887d5156356f25f45382d263b043bd2aa52803af23d05a2537ab38175"
+  },
+  {
+    "source": "test_create_template.py",
+    "destination": "archive/legacy/test_create_template.py",
+    "source_sha256": "b35d30361e854b6e84f12a9e515b709a7bbfb019e73a3b67c4fc65d3a0e22b3a"
+  },
+  {
+    "source": "test_ML_1.py",
+    "destination": "archive/legacy/test_ML_1.py",
+    "source_sha256": "01d6d9774fe1a58171e39f99f9d4e6cdd0f3dbce2e30bd4e6993a273a1bed6a7"
+  },
+  {
+    "source": "test_ML_2.py",
+    "destination": "archive/legacy/test_ML_2.py",
+    "source_sha256": "29cc7cd0cdf88dc248554b55c1ae2c5debf1bee2e300be2c6561466ab95ff19d"
+  },
+  {
+    "source": "test_rulebase_1.py",
+    "destination": "archive/legacy/test_rulebase_1.py",
+    "source_sha256": "815504dad5ace7a2f235aab15195db1af150c5d6e0132aea28f992f22fba5694"
+  },
+  {
+    "source": "un_optimized_code.py",
+    "destination": "archive/legacy/un_optimized_code.py",
+    "source_sha256": "12d0546e86478c90cf4b98988524f8a011a2fe36a388e95f6487ab4c57f3b80f"
+  },
+  {
+    "source": "utils/base_model.py",
+    "destination": "archive/legacy/utils/base_model.py",
+    "source_sha256": "7e18cd0c67b652f91881e38d26ee0896f1caad7532e907bffa7b1969cbe5d7cc"
+  },
+  {
+    "source": "utils/metrics.py",
+    "destination": "archive/legacy/utils/metrics.py",
+    "source_sha256": "b0ff968537d60b0abe665421dc1470e30d74046c9843d8dbac20561d9d12eca0"
+  },
+  {
+    "source": "utils/utils.py",
+    "destination": "archive/legacy/utils/utils.py",
+    "source_sha256": "ceae1bbb5b6058a13825d0b43b4cf932fd6bc1823b9ce3afb6cf0c5594c48c9f"
+  },
+  {
+    "source": "check_algo_performance.ipynb",
+    "destination": "archive/notebooks/check_algo_performance.ipynb",
+    "source_sha256": "213df32fa1d50673e0f2da9f8f852035c4c17304fbb43e41fd1b8d1c22c76926",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "development_nb_1.ipynb",
+    "destination": "archive/notebooks/development_nb_1.ipynb",
+    "source_sha256": "6aae18f0f31e1d2bea51487ae219370bd34b425aa74941f1be89b4200842cb9d",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "development_nb_2.ipynb",
+    "destination": "archive/notebooks/development_nb_2.ipynb",
+    "source_sha256": "10f544265a6d46c4978dc0f6ab4bd8f7e2c05e3b34970de2b799e1a96c5a4f19",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "development_nb_3.ipynb",
+    "destination": "archive/notebooks/development_nb_3.ipynb",
+    "source_sha256": "4d149670873757e04667ba8e93aa58c1312d8ca2f78f9a114727f1f1eb520d1c",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "development_nb_4.ipynb",
+    "destination": "archive/notebooks/development_nb_4.ipynb",
+    "source_sha256": "3839cc58fc7456eb1b743abab2d461420d2e22bfafd7ecc5f81033f518849ef3",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "development_nb_5.ipynb",
+    "destination": "archive/notebooks/development_nb_5.ipynb",
+    "source_sha256": "26183e11fb5ee668b886864ffe401a3e590c9d1a67a854c3cab4dcda00a7ab3d",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "explore_datasets.ipynb",
+    "destination": "archive/notebooks/explore_datasets.ipynb",
+    "source_sha256": "6e2b6882a21de7788e3661969a22390617281f501648ade5b20fd2298aade15b",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "Make_confusion_matrix.ipynb",
+    "destination": "archive/notebooks/Make_confusion_matrix.ipynb",
+    "source_sha256": "b379021a4a4fe3b0e16bd4b5dfb9138324153201a627af0ea945b8ed3b286410",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_1.ipynb",
+    "destination": "archive/notebooks/results_nb_1.ipynb",
+    "source_sha256": "798f72db40c5f92259fdd436b4eb58e7b173928b1ac555842aebbdcf24b55c92",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_2.ipynb",
+    "destination": "archive/notebooks/results_nb_2.ipynb",
+    "source_sha256": "17d91cbb73ef7f28e2dff0ba78d2af7de71057bcc15806e37a30393b573f47e2",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_3_1.ipynb",
+    "destination": "archive/notebooks/results_nb_3_1.ipynb",
+    "source_sha256": "af79478081af23ad4657d4165ec93dca3be690f6fc4f3a5cf314a380f5ed0cf7",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_3_2.ipynb",
+    "destination": "archive/notebooks/results_nb_3_2.ipynb",
+    "source_sha256": "f3e90dd70fe2390100e40b4666ea022375e1ada745168699ec2061123e44247b",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_3_3.ipynb",
+    "destination": "archive/notebooks/results_nb_3_3.ipynb",
+    "source_sha256": "9be0d5758aa38a17ff3a11e73a392d5d57c7b9469e23510483bc27398dfe5be9",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_3_4.ipynb",
+    "destination": "archive/notebooks/results_nb_3_4.ipynb",
+    "source_sha256": "f86c380f3e73c7df511c8fabb53d3ed055fd7c50124e20abce3a0995b6e26217",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_4.ipynb",
+    "destination": "archive/notebooks/results_nb_4.ipynb",
+    "source_sha256": "a9bfee798916f220e9f17a0ad6476ef28c6db5dbb9a2e67d9a6c319211b07194",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_5.ipynb",
+    "destination": "archive/notebooks/results_nb_5.ipynb",
+    "source_sha256": "c876c84b1735e5acf2939ceb1acace74a11a3915fd461875ac3b05b57d5ff851",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "results_nb_6.ipynb",
+    "destination": "archive/notebooks/results_nb_6.ipynb",
+    "source_sha256": "9903f8fc7fe5d55e3840aa7ad0564c15df0655c9d9dfd438b55482c9368c74ea",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "test.ipynb",
+    "destination": "archive/notebooks/test.ipynb",
+    "source_sha256": "2650c5c69a0ea12be5d3b741212d547ac09b297b401efcbeb0aca6b511b344e9",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  },
+  {
+    "source": "utils.ipynb",
+    "destination": "archive/notebooks/utils.ipynb",
+    "source_sha256": "81fcce2f89433885adc6e35ea2cb7f4f95b4a18163e40b077ba427df889c1bd3",
+    "transformation": "outputs, attachments, metadata cleared; archive notice added"
+  }
+]
